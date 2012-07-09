@@ -10,7 +10,7 @@
 * Tracking services
 * Not cached assets
 * HTML comments length
-* Number of inline <script> tags
+* Number of inline script tags
 * CSS complexity (number and complexity of selectors)
 * Use of localStorage vs cookies
 * Size of HTML hidden in CSS (display:none) on page load
