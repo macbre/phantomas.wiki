@@ -1,10 +1,10 @@
-## Features
+### Features
 
 * Wait for the last HTTP request to complete (aka post window.onload activity)
 * Emit an event on JavaScript error
 * Benchmark reflows and repaints
 
-## Metrics
+### Metrics
 
 * Number of POST requests
 * Tracking services
@@ -15,7 +15,7 @@
 * Use of localStorage vs cookies
 * Size of HTML hidden in CSS (display:none) on page load
 
-# Suggestions
+### Suggestions
 
 * Use Content Delivery Network
 * Use base64 encoding for images
