@@ -1,7 +1,8 @@
 ## Features
 
 * Wait for the last HTTP request to complete (aka post window.onload activity)
-* Suggestions: use Content Delivery Network, use base64 encoding for images
+* Emit an event on JavaScript error
+* Benchmark reflows and repaints
 
 ## Metrics
 
@@ -12,3 +13,9 @@
 * Number of inline <script> tags
 * CSS complexity (number and complexity of selectors)
 * Use of localStorage vs cookies
+* Size of HTML hidden in CSS (display:none) on page load
+
+# Suggestions
+
+* Use Content Delivery Network
+* Use base64 encoding for images
