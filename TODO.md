@@ -18,4 +18,5 @@
 ### Suggestions
 
 * Use Content Delivery Network
-* Use base64 encoding for images
+* Use base64 encoding for small images
+* Don't use query string (?foo=bar) in URLs to static assets + check caching TTL
