@@ -1,6 +1,6 @@
 ### Features
 
-* Wait for the last HTTP request to complete (aka post window.onload activity)
+* **Wait for the last HTTP request to complete (aka post window.onload activity)**
 * Emit an event on JavaScript error
 * Benchmark reflows and repaints
 * Export to [HAR format](http://www.softwareishard.com/blog/har-12-spec/) + metric naming convention after HTTP Archive format
