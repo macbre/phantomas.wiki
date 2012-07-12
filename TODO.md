@@ -15,9 +15,11 @@
 * CSS complexity (number and complexity of selectors)
 * Use of localStorage vs cookies
 * Size of HTML hidden in CSS (display:none) on page load
+* Number of DOM queries (via `document.getElementById`, `document.getElementsByTagName` and jQuery)
 
 ### Suggestions
 
 * Use Content Delivery Network
 * Use base64 encoding for small images
 * Don't use query string (?foo=bar) in URLs to static assets + check caching TTL
+* Repeated DOM queries (for the same selectors)
