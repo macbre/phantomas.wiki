@@ -52,6 +52,7 @@ Chunk of the response was received (response object from phantomJS is passed to 
 phantomas.on('onResourceReceived', function(res) {
   // ...
 });
+```
 
 ### recv
 The whole response was received  (additional response data is passed to the listener).
@@ -60,6 +61,7 @@ The whole response was received  (additional response data is passed to the list
 phantomas.on('recv', function(entry, res) {
   // ...
 });
+```
 
 ### base64recv
 The base64-encoded response was received  (additional response data is passed to the listener).
@@ -68,6 +70,7 @@ The base64-encoded response was received  (additional response data is passed to
 phantomas.on('base64recv', function(entry, res) {
   // ...
 });
+```
 
 ## Browser events
 
@@ -78,3 +81,4 @@ Emitted when `console.log` is called from within the page.
 phantomas.on('consoleLog', function(msg) {
   // ...
 });
+```
