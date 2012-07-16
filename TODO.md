@@ -17,7 +17,7 @@
 * **Size of HTML hidden in CSS (display:none) on page load**
 * Number of DOM queries (via `document.getElementById`, `document.getElementsByTagName` and jQuery)
 * **Size of text nodes containing whitespaces only (i.e. the "cost" of formatted HTML)**
-* Number of cache (Varnish, Squid) hits and misses
+* **Number of cache (Varnish, Squid) hits and misses**
 
 ### Suggestions
 
