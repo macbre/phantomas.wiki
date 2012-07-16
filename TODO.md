@@ -10,12 +10,13 @@
 * Number of POST requests
 * Tracking services
 * Not cached assets
-* HTML comments length
+* **HTML comments length**
 * Number of inline script tags
 * CSS complexity (number and complexity of selectors)
 * Use of localStorage vs cookies
-* Size of HTML hidden in CSS (display:none) on page load
+* **Size of HTML hidden in CSS (display:none) on page load**
 * Number of DOM queries (via `document.getElementById`, `document.getElementsByTagName` and jQuery)
+* **Size of text nodes containing whitespaces only (i.e. the "cost" of formatted HTML)**
 
 ### Suggestions
 
