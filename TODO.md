@@ -20,6 +20,7 @@
 * **Size of text nodes containing whitespaces only (i.e. the "cost" of formatted HTML)**
 * **Number of cache (Varnish, Squid) hits and misses**
 * **Number and size of HTTP headers sent and received**
+* Number of events bound using jQuery
 
 ### Suggestions
 
