@@ -14,7 +14,7 @@
 * Number of inline script tags
 * CSS complexity (number and complexity of selectors)
 * **localStorage entries**
-* Cookies (length, total number, number per domain)
+* **Cookies (length, total number, number per domain)**
 * **Size of HTML hidden in CSS (display:none) on page load**
 * Number of DOM queries (via `document.getElementById`, `document.getElementsByTagName` and jQuery)
 * **Size of text nodes containing whitespaces only (i.e. the "cost" of formatted HTML)**
