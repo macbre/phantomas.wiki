@@ -28,3 +28,9 @@
 * Use base64 encoding for small images
 * Don't use query string (?foo=bar) in URLs to static assets + check caching TTL
 * Repeated DOM queries (for the same selectors)
+
+### phantomjs bugs nice to be fixed
+
+* [Content-Length header isn't available for Content-Encoding:gzip](http://code.google.com/p/phantomjs/issues/detail?id=156)
+* [Support for getting body of requests or responses](http://code.google.com/p/phantomjs/issues/detail?id=158)
+* [bodySize wrong values](http://code.google.com/p/phantomjs/issues/detail?id=169)
