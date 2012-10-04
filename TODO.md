@@ -29,6 +29,7 @@
 * Use base64 encoding for small images
 * Don't use query string (?foo=bar) in URLs to static assets + check caching TTL
 * Repeated DOM queries (for the same selectors)
+* Detecting SPOFs (single points of failure)
 
 ### phantomjs bugs nice to be fixed
 
