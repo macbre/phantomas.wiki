@@ -17,11 +17,11 @@
 * **localStorage entries**
 * **Cookies (length, total number, number per domain)**
 * **Size of HTML hidden in CSS (display:none) on page load**
-* Number of DOM queries (via `document.getElementById`, `document.getElementsByTagName` and jQuery)
+* **Number of DOM queries (via `document.getElementById`, `document.getElementsByTagName` and jQuery)**
 * **Size of text nodes containing whitespaces only (i.e. the "cost" of formatted HTML)**
 * **Number of cache (Varnish, Squid) hits and misses**
 * **Number and size of HTTP headers sent and received**
-* Number of events bound using jQuery
+* **Number of events bound using jQuery**
 * Number of DOM nodes insertions
 
 ### Suggestions
