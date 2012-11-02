@@ -22,7 +22,7 @@
 * **Number of cache (Varnish, Squid) hits and misses**
 * **Number and size of HTTP headers sent and received**
 * **Number of events bound using jQuery**
-* Number of DOM nodes insertions
+* **Number of DOM nodes insertions**
 
 ### Suggestions
 
