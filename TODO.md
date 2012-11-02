@@ -37,3 +37,4 @@
 * [Content-Length header isn't available for Content-Encoding:gzip](http://code.google.com/p/phantomjs/issues/detail?id=156)
 * [Support for getting body of requests or responses](http://code.google.com/p/phantomjs/issues/detail?id=158)
 * [bodySize wrong values](http://code.google.com/p/phantomjs/issues/detail?id=169)
+* [PhantomJS Crash on multiple instances](http://code.google.com/p/phantomjs/issues/detail?id=673)
