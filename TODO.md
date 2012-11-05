@@ -13,6 +13,8 @@
 * Not cached assets
 * **HTML comments length**
 * Number of inline script tags
+* Number of inline style tags
+* Number of inline styling (i.e. `style` attributes)
 * CSS complexity (number and complexity of selectors)
 * **localStorage entries**
 * **Cookies (length, total number, number per domain)**
@@ -23,6 +25,7 @@
 * **Number and size of HTTP headers sent and received**
 * **Number of events bound using jQuery**
 * **Number of DOM nodes insertions**
+* Monitor AJAX requests
 
 ### Suggestions
 
