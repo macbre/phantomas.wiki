@@ -14,7 +14,7 @@
 * **HTML comments length**
 * Number of inline script tags
 * Number of inline style tags
-* Number of inline styling (i.e. `style` attributes)
+* **Number of inline styling (i.e. `style` attributes)**
 * CSS complexity (number and complexity of selectors)
 * **localStorage entries**
 * **Cookies (length, total number, number per domain)**
