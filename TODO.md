@@ -26,6 +26,7 @@
 * **Number of events bound using jQuery**
 * **Number of DOM nodes insertions**
 * Monitor AJAX requests
+* Monitor calls to ``document.write``
 
 ### Suggestions
 
