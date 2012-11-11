@@ -27,6 +27,11 @@
 * **Number of DOM nodes insertions**
 * Monitor AJAX requests
 * Monitor calls to ``document.write``
+* Get response content:
+ * real response's size data, CSS/JS code analysis, ...
+ * SPOF detection (initial page's HTML)
+ * [Using sync XHR request](http://facebook.stackoverflow.com/questions/12215844/get-html-with-current-styles-maybe-inlined-of-a-page-that-finished-rendering-a)
+ * [Dev branch](https://github.com/macbre/phantomas/tree/content-fetching-xhr)
 
 ### Suggestions
 
