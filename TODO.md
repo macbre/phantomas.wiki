@@ -8,8 +8,8 @@
 
 ### Metrics
 
-* Number of POST requests
-* Tracking services
+* **Number of POST requests**
+* **Tracking services**
 * Not cached assets
 * **HTML comments length**
 * Number of inline script tags
@@ -25,7 +25,7 @@
 * **Number and size of HTTP headers sent and received**
 * **Number of events bound using jQuery**
 * **Number of DOM nodes insertions**
-* Monitor AJAX requests
+* **Monitor AJAX requests**
 * Monitor calls to ``document.write``
 * Get response content:
  * real response's size data, CSS/JS code analysis, ...
