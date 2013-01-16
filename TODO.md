@@ -5,6 +5,7 @@
 * Benchmark reflows and repaints
 * Export to [HAR format](http://www.softwareishard.com/blog/har-12-spec/) + metric naming convention after HTTP Archive format
 * Reports for "cold" and "warm" browser cache
+* "Unit test" style of performance monitoring
 
 ### Metrics
 
