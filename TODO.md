@@ -42,6 +42,7 @@
 * **Don't use query string (?foo=bar) in URLs to static assets + check caching TTL**
 * Repeated DOM queries (for the same selectors)
 * Detecting SPOFs (single points of failure) - [example](http://edition.cnn.com/2012/10/15/sport/football/football-liverpool-anfield/index.html)
+* Image tags without dimensions provided
 
 ### phantomjs bugs nice to be fixed
 
