@@ -1,0 +1,27 @@
+Phantomas exposes ``window.__phantomas`` "scope" containing helper functions that **can be called from within the page phantomas is run against**.
+
+Defined in ``core/scope.js`` file and injected when ``onInitialized`` event is triggered.
+
+## Helper functions
+
+### log
+
+Adds an entry to phantomas log (available in ``--verbose`` mode or logged to a file when ``--log`` is provided):
+
+```js
+window.__phantomas && window.__phantomas.log("An event foo took place!");
+```
+
+### spy
+
+Proxy function to trace calls to native DOM methods (used mostly inside phantomas modules):
+
+```js
+(function(phantomas) {
+  phantomas.spy(window.document, 'getElementById', function(id) {
+    phantomas.log('document.getElementById called with "' + id + '"');
+  });
+})(window.__phantomas);
+```
+
+Callback is provided with arguments original function was called with.
