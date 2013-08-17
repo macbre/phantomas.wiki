@@ -4,6 +4,19 @@ Defined in ``core/scope.js`` file and injected when ``onInitialized`` event is t
 
 ## Helper functions
 
+### getDOMPath
+
+Returns "DOM path" to a given node (starting from body down to the node):
+
+```js
+(function(phantomas) {
+  var node = document.getElementById('issues_next')
+
+  // body > div.wrapper > div.site > div.container > div.repository-with-sidebar.repo-container > div#js-repo-pjax-container > div#issues_next
+  phantomas.log(phantomas.getDOMPath(node));
+})(window.__phantomas);
+```
+
 ### log
 
 Adds an entry to phantomas log (available in ``--verbose`` mode or logged to a file when ``--log`` is provided):
