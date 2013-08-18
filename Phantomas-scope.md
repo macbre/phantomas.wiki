@@ -17,12 +17,38 @@ Returns "DOM path" to a given node (starting from body down to the node):
 })(window.__phantomas);
 ```
 
+### incrMetric
+
+Increases the value of given metric (by default by ``1``):
+
+```js
+(function(phantomas) {
+  var start = Date.now();
+  phantomas.spy(Element.prototype, 'addEventListener', function(eventType) {
+    phantomas.incrMetric('eventOn' + eventType);
+  });
+})(window.__phantomas);
+```
+
 ### log
 
 Adds an entry to phantomas log (available in ``--verbose`` mode or logged to a file when ``--log`` is provided):
 
 ```js
 window.__phantomas && window.__phantomas.log("An event foo took place!");
+```
+
+### setMetric
+
+Sets a value of given metric:
+
+```js
+(function(phantomas) {
+  var start = Date.now();
+  document.addEventListener("DOMContentLoaded", function() {
+    phantomas.setMetric('onDOMReadyTime', Date.now() - start);
+  }, false);
+})(window.__phantomas);
 ```
 
 ### spy
