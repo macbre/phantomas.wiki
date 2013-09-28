@@ -4,6 +4,10 @@
 
 Performance monitoring
 
+#### [Meetup](http://www.meetup.com)
+
+Front end code quality and synthetic performance monitoring.
+
 ### Tweets
 
 * https://twitter.com/pinceladasdaweb/status/327823198571872258
