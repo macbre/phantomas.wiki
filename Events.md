@@ -2,7 +2,7 @@ phantomas core uses [EventEmitter](http://nodejs.org/docs/latest/api/events.html
 
 ## Generic events
 
-_In the order of triggering_
+> In the order of triggering
 
 ### pageBeforeOpen
 fired before the page is requested.
@@ -31,8 +31,15 @@ Triggered just before the final report is generated. The last chance to add or m
 HTTP request was sent (request object from phantomJS is passed to the listener).
 
 ``` js
-phantomas.on('onResourceRequested', function(res) {
-  // ...
+phantomas.on('onResourceRequested', function(res) { /* ... */ });
+```
+
+### beforeSend
+Emitted just before HTTP request is sent.
+
+``` js
+phantomas.on('beforeSend', function(entry, res) {
+  entry.block(); // call to block the request
 });
 ```
 
@@ -40,36 +47,28 @@ phantomas.on('onResourceRequested', function(res) {
 HTTP request was sent (additional request data is passed to the listener).
 
 ``` js
-phantomas.on('send', function(entry, res) {
-  // ...
-});
+phantomas.on('send', function(entry, res) { /* ... */ });
 ```
 
 ### onResourceReceived
 Chunk of the response was received (response object from phantomJS is passed to the listener).
 
 ``` js
-phantomas.on('onResourceReceived', function(res) {
-  // ...
-});
+phantomas.on('onResourceReceived', function(res) { /* ... */ });
 ```
 
 ### recv
 The whole response was received  (additional response data is passed to the listener).
 
 ``` js
-phantomas.on('recv', function(entry, res) {
-  // ...
-});
+phantomas.on('recv', function(entry, res) { /* ... */ });
 ```
 
 ### base64recv
 The base64-encoded response was received  (additional response data is passed to the listener).
 
 ``` js
-phantomas.on('base64recv', function(entry, res) {
-  // ...
-});
+phantomas.on('base64recv', function(entry, res) { /* ... */ });
 ```
 
 ## Browser events
@@ -78,7 +77,38 @@ phantomas.on('base64recv', function(entry, res) {
 Emitted when `console.log` is called from within the page.
 
 ``` js
-phantomas.on('consoleLog', function(msg) {
-  // ...
+console.log('%s: %s', 'foo', 123);
+
+phantomas.on('consoleLog', function(msg, data) {
+  // msg = 'foo: 123'
+  // data = ['%s: %s', 'foo', 123]
 });
+```
+
+### jserror
+Emitted when JavaScript error occurs
+
+``` js
+phantomas.on('jserror', function(msg, trace) { /* ... */ });
+```
+
+### alert
+Emitted when ``alert()`` function is called
+
+``` js
+phantomas.on('alert', function(msg) { /* ... */ });
+```
+
+### confirm
+Emitted when ``confirm()`` function is called
+
+``` js
+phantomas.on('confirm', function(msg) { /* ... */ });
+```
+
+### prompt
+Emitted when ``prompt()`` function is called
+
+``` js
+phantomas.on('prompt', function(msg) { /* ... */ });
 ```
