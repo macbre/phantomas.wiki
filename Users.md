@@ -1,12 +1,12 @@
 ### Who's using phantomas?
 
-#### [Acme Inc](http://acme.com)
-
-Performance monitoring
-
 #### [Meetup](http://www.meetup.com)
 
 Front end code quality and synthetic performance monitoring.
+
+#### [webperf.isgoodness.com](http://webperf.isgoodness.com/)
+
+Webperf reports
 
 ### Tweets
 
