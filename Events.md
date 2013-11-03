@@ -14,7 +14,10 @@ fired just after page is requested.
 Loading of the page has just started.
 
 ### init
-phantomJS page was created, but URL is not yet loaded. You can now try to inject custom JavaScript code in the page environment.
+
+> Not fired when in ``--disable-js`` mode
+
+PhantomJS page was created, but URL is not yet loaded. You can now try to inject custom JavaScript code in the page environment.
 
 ### loadFinished
 Page is successfully loaded.
