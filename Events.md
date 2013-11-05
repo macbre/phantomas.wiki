@@ -2,7 +2,7 @@ phantomas core uses [EventEmitter](http://nodejs.org/docs/latest/api/events.html
 
 ## Generic events
 
-> In the order of triggering
+> In the order of triggering. Refer to [PhantomJS events docs](https://github.com/ariya/phantomjs/wiki/API-Reference-WebPage#wiki-webpage-onInitialized).
 
 ### pageBeforeOpen
 fired before the page is requested.
