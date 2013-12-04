@@ -8,6 +8,10 @@ Front end code quality and synthetic performance monitoring.
 
 Webperf reports
 
+#### [Web Experience Toolkit](https://github.com/wet-boew/wet-boew/)
+
+Web performance and optimisation analysis and reporting.
+
 ### Tweets
 
 * https://twitter.com/pinceladasdaweb/status/327823198571872258
