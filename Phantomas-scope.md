@@ -4,7 +4,7 @@ Defined in ``core/scope.js`` file and injected when ``onInitialized`` event is t
 
 ## Helper functions
 
-### addOffender(metricName, msg)
+### addOffender
 
 Adds a offender message for a given metric:
 
