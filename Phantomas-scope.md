@@ -4,6 +4,18 @@ Defined in ``core/scope.js`` file and injected when ``onInitialized`` event is t
 
 ## Helper functions
 
+### addOffender(metricName, msg)
+
+Adds a offender message for a given metric:
+
+```js
+(function(phantomas) {
+  if (foo > 1234) {
+    phantomas.addOffender('foo', 'Value higher than expected in ' + bar);
+  }
+})(window.__phantomas);
+```
+
 ### getDOMPath
 
 Returns "DOM path" to a given node (starting from body down to the node):
@@ -47,6 +59,18 @@ Sets a value of given metric:
   var start = Date.now();
   document.addEventListener("DOMContentLoaded", function() {
     phantomas.setMetric('onDOMReadyTime', Date.now() - start);
+  }, false);
+})(window.__phantomas);
+```
+
+### setMarkerMetric
+
+Sets a value of given metric to the time that elapsed since ``responseEnd`` event (i.e. the arrival of the last byte of the initial HTML):
+
+```js
+(function(phantomas) {
+  document.addEventListener("DOMContentLoaded", function() {
+    phantomas.setMarkerMetric('onDOMReadyTime');
   }, false);
 })(window.__phantomas);
 ```
