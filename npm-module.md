@@ -8,6 +8,35 @@ npm install phantomas --save
 
 This will install phantomas from npm repository and add a dependency to your project ``package.json`` file.
 
+## Example
+
+```js
+#!/usr/bin/env node
+var phantomas = require('phantomas');
+
+console.log(phantomas); // { [Function: phantomas] path: '...', version: '0.10.1' }
+
+phantomas('http://example.com', {"analyze-css": true}, function(err, res) {
+        console.log([
+                'phantomas results',
+                err, // null or exit code from phantomas process
+                res // JSON formatted results
+        ]);
+});
+```
+
+Now, run the code:
+
+```
+node example.js
+```
+
+Run in debug mode:
+
+```
+DEBUG=phantomas* node example.js
+```
+
 ## API
 
 ```js
