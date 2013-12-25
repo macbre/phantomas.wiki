@@ -2,9 +2,9 @@ phantomas can be used as CommonJS module from within your nodejs code:
 
 ## Install
 
-``
+```
 npm install phantomas --save
-``
+```
 
 This will install phantomas from npm repository and add a dependency to your project ``package.json`` file.
 
