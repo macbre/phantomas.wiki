@@ -39,11 +39,14 @@ DEBUG=phantomas* node example.js
 
 ## API
 
+Take a look at [the example script](https://github.com/macbre/phantomas/blob/master/examples/npm.js)
+
 ```js
 var phantomas = require('phantomas'),
   task;
 
-console.log(phantomas.version); // 0.9.0
+console.log(phantomas.version); // 0.12.1
+console.log(phantomas.metadata.metrics); // metrics metadata - issue #224
 
 task = phantomas(url, options, function(err, res) {
   // err: exit code
@@ -58,18 +61,22 @@ task.stderr.pipe(process.stderr);
 
 // Events handling
 task.on('progress', function(progress) {
-  // ...
+  // reports page loading progress
+});
+
+task.on('milestone', function(milestone) {
+  // reports page loading milestone - first byte received, onDOMReady, window.onload
+});
+
+task.on('log', function(msg) {
+  // emitted on every log message sent by phantomas
 });
 
 task.on('results', function(results) {
-  // raw data (formatted as specified by --format option)
+  // results object with metrics values, offenders, asserts data
 });
 
-task.on('data', function(data) {
-  // parsed JSON results (in --format=json)
-});
-
-task.on('error', function(err) {
-  // ..
+task.on('error', function(exitCode) {
+  // reports phantomas exit code (if not zero)
 });
 ```
