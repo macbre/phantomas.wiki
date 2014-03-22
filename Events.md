@@ -19,6 +19,13 @@ Loading of the page has just started.
 
 PhantomJS page was created, but URL is not yet loaded. You can now try to inject custom JavaScript code in the page environment.
 
+### progress
+Reports the progress of loading the page
+
+``` js
+phantomas.on('progress', function(progress, incr) { /* ... */ });
+```
+
 ### loadFinished
 Page is successfully loaded.
 
