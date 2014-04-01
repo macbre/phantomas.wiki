@@ -20,7 +20,7 @@ phantomas('http://example.com', {"analyze-css": true}, function(err, json, resul
         console.log([
                 'phantomas results',
                 err, // null or exit code from phantomas process
-                json, // JSON formatted results
+                json, // parsed JSON with raw results
                 results // results object with metrics values, offenders, asserts data
         ]);
 });
@@ -49,9 +49,10 @@ var phantomas = require('phantomas'),
 console.log(phantomas.version); // 1.0.0
 console.log(phantomas.metadata.metrics); // metrics metadata - issue #224
 
-task = phantomas(url, options, function(err, res) {
+task = phantomas(url, options, function(err, json, results) {
   // err: exit code
-  // res: parsed JSON or raw data (TAP / CSV / XML)
+  // json: parsed JSON with raw results
+  // results: results object with metrics values, offenders, asserts data
 });
 
 console.log(task.pid); // process ID
