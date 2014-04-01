@@ -80,3 +80,7 @@ task.on('error', function(exitCode) {
   // reports phantomas exit code (if not zero)
 });
 ```
+
+## Limitations
+
+CommonJS module does not handle different reporters as ``phantomas`` command line tool does. Metrics are only available as "raw" object or wrapped in results object.
