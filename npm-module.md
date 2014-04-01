@@ -1,4 +1,4 @@
-phantomas can be used as CommonJS module from within your nodejs code:
+phantomas exposes its API (via CommonJS module) for easy integration with your nodejs code. You can easily perform phantomas runs and gather metrics and asserts results.
 
 ## Install
 
