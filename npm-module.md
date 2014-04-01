@@ -14,13 +14,14 @@ This will install phantomas from npm repository and add a dependency to your pro
 #!/usr/bin/env node
 var phantomas = require('phantomas');
 
-console.log(phantomas); // { [Function: phantomas] path: '...', version: '0.10.1' }
+console.log(phantomas); // { [Function: phantomas] path: '...', version: '1.0.0' }
 
-phantomas('http://example.com', {"analyze-css": true}, function(err, res) {
+phantomas('http://example.com', {"analyze-css": true}, function(err, json, results) {
         console.log([
                 'phantomas results',
                 err, // null or exit code from phantomas process
-                res // JSON formatted results
+                json, // JSON formatted results
+                results // results object with metrics values, offenders, asserts data
         ]);
 });
 ```
@@ -45,7 +46,7 @@ Take a look at [the example script](https://github.com/macbre/phantomas/blob/mas
 var phantomas = require('phantomas'),
   task;
 
-console.log(phantomas.version); // 0.12.1
+console.log(phantomas.version); // 1.0.0
 console.log(phantomas.metadata.metrics); // metrics metadata - issue #224
 
 task = phantomas(url, options, function(err, res) {
