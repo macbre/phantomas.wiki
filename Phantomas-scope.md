@@ -16,17 +16,31 @@ Adds a offender message for a given metric:
 })(window.__phantomas);
 ```
 
-### getDOMPath
+### addOffender
 
-Returns "DOM path" to a given node (starting from body down to the node):
+Adds a offender message for a given metric:
 
 ```js
 (function(phantomas) {
-  var node = document.getElementById('issues_next')
-
-  // body > div.wrapper > div.site > div.container > div.repository-with-sidebar.repo-container > div#js-repo-pjax-container > div#issues_next
-  phantomas.log(phantomas.getDOMPath(node));
+  if (foo > 1234) {
+    phantomas.addOffender('foo', 'Value higher than expected in ' + bar);
+  }
 })(window.__phantomas);
+```
+
+### emit
+
+Emits an event that phantomas module can bind to.
+
+```js
+(function(phantomas) {
+  phantomas.emit('foo', 'param1', 'param2');
+})(window.__phantomas);
+
+// in phantomas module
+phantomas.on('foo', function(param1, param2) {
+  // event handling
+});
 ```
 
 ### incrMetric
