@@ -85,4 +85,5 @@ task.on('error', function(exitCode) {
 
 ## Limitations
 
-CommonJS module does not handle different reporters as ``phantomas`` command line tool does. Metrics are only available as "raw" object or wrapped in results object.
+* CommonJS module does not handle different reporters as ``phantomas`` command line tool does. Metrics are only available as "raw" object or wrapped in results object.
+* CommonJS module does not support multiple runs (`--runs` switch from CLI tool). You need to create a loop in your code and call `phantomas` function multiple times.
