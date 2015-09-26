@@ -16,6 +16,10 @@ Web performance and optimisation analysis and reporting.
 
 Compare the performance of 2 websites from multiple locations
 
+#### [Is My Site Fast Enough](http://www.ismysitefastenough.com/)
+
+Compare the performance of competing websites
+
 ### Tweets
 
 * https://twitter.com/pinceladasdaweb/status/327823198571872258
