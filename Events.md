@@ -37,34 +37,11 @@ Triggered just before the final report is generated. The last chance to add or m
 
 ## HTTP traffic
 
-### onResourceRequested
-HTTP request was sent (request object from phantomJS is passed to the listener).
-
-``` js
-phantomas.on('onResourceRequested', function(res) { /* ... */ });
-```
-
-### beforeSend
-Emitted just before HTTP request is sent.
-
-``` js
-phantomas.on('beforeSend', function(entry, res) {
-  entry.block(); // call to block the request
-});
-```
-
 ### send
 HTTP request was sent (additional request data is passed to the listener).
 
 ``` js
 phantomas.on('send', function(entry, res) { /* ... */ });
-```
-
-### onResourceReceived
-Chunk of the response was received (response object from phantomJS is passed to the listener).
-
-``` js
-phantomas.on('onResourceReceived', function(res) { /* ... */ });
 ```
 
 ### recv
