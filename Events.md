@@ -1,19 +1,21 @@
-phantomas core uses [EventEmitter](http://nodejs.org/docs/latest/api/events.html), well known from nodejs, to trigger events each module can attach handlers to.
+phantomas core uses [EventEmitter](http://nodejs.org/docs/latest/api/events.html), well known from nodejs, to trigger events each module can attach handlers to via `phantomas.on()` function.
+
+> Please note that not all events are exposed to npm module via ipc events (these events are marked as _internal_).
 
 ## Generic events
 
 > In the order of triggering. Refer to [PhantomJS events docs](https://github.com/ariya/phantomjs/wiki/API-Reference-WebPage#wiki-webpage-onInitialized).
 
-### pageBeforeOpen
+### pageBeforeOpen  _internal_
 fired before the page is requested.
 
-### pageOpen
+### pageOpen  _internal_
 fired just after page is requested.
 
-### loadStarted
+### loadStarted  _internal_
 Loading of the page has just started.
 
-### init
+### init  _internal_
 
 > Not fired when in ``--disable-js`` mode
 
@@ -26,13 +28,13 @@ Reports the progress of loading the page
 phantomas.on('progress', function(progress, incr) { /* ... */ });
 ```
 
-### loadFinished
+### loadFinished  _internal_
 Page is successfully loaded.
 
-### loadFailed
+### loadFailed  _internal_
 Page failed to load.
 
-### report
+### report  _internal_
 Triggered just before the final report is generated. The last chance to add or modify a metric.
 
 ## HTTP traffic
@@ -60,7 +62,7 @@ phantomas.on('base64recv', function(entry, res) { /* ... */ });
 
 ## Browser events
 
-### consoleLog
+### consoleLog  _internal_
 Emitted when `console.log` is called from within the page.
 
 ``` js
@@ -72,30 +74,50 @@ phantomas.on('consoleLog', function(msg, data) {
 });
 ```
 
-### jserror
+### jserror  _internal_
 Emitted when JavaScript error occurs
 
 ``` js
 phantomas.on('jserror', function(msg, trace) { /* ... */ });
 ```
 
-### alert
+### alert  _internal_
 Emitted when ``alert()`` function is called
 
 ``` js
 phantomas.on('alert', function(msg) { /* ... */ });
 ```
 
-### confirm
+### confirm  _internal_
 Emitted when ``confirm()`` function is called
 
 ``` js
 phantomas.on('confirm', function(msg) { /* ... */ });
 ```
 
-### prompt
+### prompt  _internal_
 Emitted when ``prompt()`` function is called
 
 ``` js
 phantomas.on('prompt', function(msg) { /* ... */ });
+```
+
+## npm module events
+
+When you're using phantomas npm module to run phantomas from within Node.js code the following events can be bound to:
+
+```
+$ ./examples/promise.js | grep "Milestone reached"
+Milestone reached: responseEnd
+Milestone reached: domInteractive
+Milestone reached: domReady
+Milestone reached: domComplete
+```
+
+via
+
+```js
+run.on('milestone', function(milestone) {
+        console.log('Milestone reached: %s', milestone);
+});
 ```
